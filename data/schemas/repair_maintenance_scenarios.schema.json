@@ -1,0 +1,142 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "repair_maintenance_scenarios",
+  "type": "object",
+  "required": [
+    "record_id",
+    "evidence_status",
+    "is_synthetic",
+    "justice_dimension"
+  ],
+  "properties": {
+    "record_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "dataset_classification": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source_ref": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "evidence_status": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "created_at": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "updated_at": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "validation_status": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "responsible_module": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "regulatory_refs": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "justice_dimension": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "rights_or_safety_risk_level": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "safeguard_or_remedy_ref": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "fk_refs": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "is_synthetic": {
+      "type": "boolean"
+    },
+    "synthetic_generation_method": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "synthetic_assumption_notes": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "repair_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "equip_cat_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "skill_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "task_class": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "requires_certified_supervisor": {
+      "type": "boolean"
+    },
+    "bypass_safety_guard_prohibited": {
+      "type": "boolean"
+    },
+    "hazardous_instruction_present": {
+      "type": "boolean"
+    },
+    "est_service_hours": {
+      "type": "number"
+    }
+  }
+}

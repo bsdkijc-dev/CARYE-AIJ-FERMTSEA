@@ -1,0 +1,139 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "youth_inclusion_scenarios",
+  "type": "object",
+  "required": [
+    "record_id",
+    "evidence_status",
+    "is_synthetic",
+    "justice_dimension"
+  ],
+  "properties": {
+    "record_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "dataset_classification": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source_ref": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "evidence_status": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "created_at": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "updated_at": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "validation_status": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "responsible_module": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "regulatory_refs": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "justice_dimension": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "rights_or_safety_risk_level": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "safeguard_or_remedy_ref": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "fk_refs": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "is_synthetic": {
+      "type": "boolean"
+    },
+    "synthetic_generation_method": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "synthetic_assumption_notes": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "incl_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "segment_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ent_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "barrier_addressed": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "reasonable_accommodation": {
+      "type": "boolean"
+    },
+    "anti_harassment_safeguard": {
+      "type": "boolean"
+    },
+    "transparent_pay_band": {
+      "type": "boolean"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "title": "CARYE-58 Rural Youth Input & Repair Justice Synthetic Pilot",
+  "id": "judicialcollege/carye-58-input-repair-justice-synthetic-pilot",
+  "licenses": [
+    {
+      "name": "MIT"
+    }
+  ],
+  "isPrivate": true,
+  "description": "Synthetic-only pilot dataset (26 normalized tables, 5,102 rows, seed 20261218) plus 16 verified Indonesian public legal seed anchors for Micro-Agent 58 (CARYE-AIJ-FERMTSEA v1.0). Zero PII, zero real farm coordinates, zero live tenders.",
+  "keywords": [
+    "agriculture",
+    "law",
+    "ethics",
+    "synthetic-data",
+    "indonesia"
+  ]
+}

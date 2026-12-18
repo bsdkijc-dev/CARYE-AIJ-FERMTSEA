@@ -1,0 +1,181 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "regulatory_instruments",
+  "type": "object",
+  "required": [
+    "record_id",
+    "evidence_status",
+    "is_synthetic",
+    "justice_dimension"
+  ],
+  "properties": {
+    "record_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "dataset_classification": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source_ref": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "evidence_status": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "created_at": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "updated_at": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "validation_status": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "responsible_module": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "regulatory_refs": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "justice_dimension": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "rights_or_safety_risk_level": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "safeguard_or_remedy_ref": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "fk_refs": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "is_synthetic": {
+      "type": "boolean"
+    },
+    "instrument_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "official_title": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "issuing_institution": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "number": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "year": {
+      "type": "integer"
+    },
+    "legal_status": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "effective_date": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "regulated_activity": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "responsible_authority": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "official_source": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source_url": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "publication_date": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "retrieval_date": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "verification_status": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "exact_passage_ref": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  }
+}

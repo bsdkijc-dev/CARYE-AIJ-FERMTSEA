@@ -1,0 +1,100 @@
+{
+  "agent": "CARYE-AIJ-FERMTSEA v1.0",
+  "phase": "phase_4_synthetic_policy_simulations",
+  "generated_at": "2026-12-18T10:00:50.302302+00:00",
+  "evidence_status": "model_generated_estimate",
+  "causal_claim_made": false,
+  "baselines": {
+    "avg_seasonal_downtime_days": 14.73,
+    "avg_repair_turnaround_days": 9.65,
+    "service_desert_pct": 45.5,
+    "avg_shared_utilisation_pct": 54.6,
+    "elite_capture_risk_pct": 23.0,
+    "avg_maintenance_reserve_pct": 15.8,
+    "delayed_payment_risk_pct": 26.0,
+    "avg_apprenticeship_allowance_idr_sim": 2316891.0,
+    "inclusion_reasonable_accommodation_pct": 100.0
+  },
+  "scenarios": [
+    {
+      "scenario_id": "SIM-S1-MOBILE-REPAIR",
+      "lever": "Mobile repair-route dispatch into service deserts",
+      "baseline_metric": 14.73,
+      "simulated_metric": 10.01,
+      "unit": "days_downtime",
+      "delta_pct": -32.0,
+      "assumption": "Assumes -32% modeled seasonal downtime reduction from bi-weekly mobile technician routing (unverified synthetic assumption).",
+      "evidence_status": "model_generated_estimate"
+    },
+    {
+      "scenario_id": "SIM-S2-SHARED-RENTAL-FAIRNESS",
+      "lever": "Transparent queue + published fee schedule enforcement",
+      "baseline_metric": 23.0,
+      "simulated_metric": 8.0,
+      "unit": "elite_capture_flag_pct",
+      "delta_pct": -65.0,
+      "assumption": "Assumes cooperative queue audits under Permentan 21/2023 + UU 25/1992 reduce discretionary queue bias.",
+      "evidence_status": "model_generated_estimate"
+    },
+    {
+      "scenario_id": "SIM-S3-RESERVE-ADEQUACY",
+      "lever": "Ring-fenced 15% minimum maintenance reserve",
+      "baseline_metric": 15.8,
+      "simulated_metric": 17.6,
+      "unit": "reserve_share_of_gross_rev_pct",
+      "delta_pct": 11.4,
+      "assumption": "Tests liquidity buffer against peak-season breakdowns without raising smallholder user fees.",
+      "evidence_status": "model_generated_estimate"
+    },
+    {
+      "scenario_id": "SIM-S4-PAID-APPRENTICESHIPS",
+      "lever": "UU 27/2026 compliant paid apprenticeships (JKK/JKM + written contract)",
+      "baseline_metric": 200,
+      "simulated_metric": 200,
+      "unit": "compliant_slots_sim",
+      "delta_pct": 0.0,
+      "assumption": "100% of 200 synthetic apprenticeship slots maintain written agreements, <=40h/wk, JKK/JKM, zero unpaid labour, avg allowance IDR 2,316,891/mo.",
+      "evidence_status": "model_generated_estimate"
+    },
+    {
+      "scenario_id": "SIM-S5-ANTI-COUNTERFEIT-TRACE",
+      "lever": "Batch traceability & registration check gate (Permentan 43/2019 & 01/2019)",
+      "baseline_metric": 100.0,
+      "simulated_metric": 100.0,
+      "unit": "verified_batch_pct",
+      "delta_pct": 0.0,
+      "assumption": "Synthetic basket strictly excludes unregistered/expired crop-protection and counterfeit spare parts.",
+      "evidence_status": "model_generated_estimate"
+    },
+    {
+      "scenario_id": "SIM-S6-DELAYED-PAYMENT-SHIELD",
+      "lever": "Cooperative escrow & BPSK/mediation redress",
+      "baseline_metric": 26.0,
+      "simulated_metric": 11.7,
+      "unit": "delayed_pay_risk_pct",
+      "delta_pct": -55.0,
+      "assumption": "Models reduction in worker payment-delay incidence with upfront fee scheduling.",
+      "evidence_status": "model_generated_estimate"
+    },
+    {
+      "scenario_id": "SIM-S7-IRRIGATION-TAIL-END",
+      "lever": "Scheduled preventive pump/valve service for tail-end farmers",
+      "baseline_metric": 100.0,
+      "simulated_metric": 100.0,
+      "unit": "tail_end_protected_pct",
+      "delta_pct": 0.0,
+      "assumption": "Separates routine servicing from licensed engineering under Water/Infrastructure Agent 23/55 coordination.",
+      "evidence_status": "model_generated_estimate"
+    },
+    {
+      "scenario_id": "SIM-S8-B3-SAFE-ROUTING",
+      "lever": "Licensed B3 waste handoff (PP 22/2021) + zero safety-part reuse",
+      "baseline_metric": 100.0,
+      "simulated_metric": 100.0,
+      "unit": "licensed_b3_pct",
+      "delta_pct": 0.0,
+      "assumption": "Prevents informal battery/oil dumping and blocks reuse of brakes, guards, and electrical interlocks.",
+      "evidence_status": "model_generated_estimate"
+    }
+  ]
+}
